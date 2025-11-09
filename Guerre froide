@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Plan - La Guerre froide (1947-1991)</title>
+<style>
+  :root{
+    --bg:#0b0c10;--card:#151720;--text:#e9ecf1;--muted:#9aa4b2;--ring:#2a2f3a;--accent:#7aa2ff;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;padding:32px 16px;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",sans-serif;
+    background:radial-gradient(1200px 800px at 10% -10%,#1a1f2b 0%,#0b0c10 55%) no-repeat,var(--bg);
+    color:var(--text)
+  }
+  .wrap{max-width:980px;margin:0 auto}
+  h1{font-size:clamp(1.4rem,2.4vw,2rem);margin:0 0 14px}
+  .toolbar{
+    display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0 20px
+  }
+  button{
+    background:var(--accent);color:#0b1022;border:0;border-radius:999px;
+    padding:10px 14px;font-weight:600;cursor:pointer
+  }
+  .card{
+    background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02));
+    border:1px solid var(--ring);border-radius:16px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.25)
+  }
+  details{margin:10px 0;padding-left:2px}
+  summary{
+    cursor:pointer;list-style:none;user-select:none;padding:10px 12px;border-radius:10px;
+    background:#111521;border:1px solid #1d2330;transition:background .2s,border-color .2s;position:relative
+  }
+  summary:hover{background:#12182a;border-color:#2a3347}
+  summary::marker{display:none}
+  details[open]>summary{background:#131a2f;border-color:#39486a}
+  details details{margin-left:18px}
+  ul{margin:8px 0 12px 22px}
+  li{margin:4px 0;color:var(--muted)}
+  .hint{color:var(--muted);margin-bottom:10px;font-size:.95rem}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>🌍 La Guerre froide (1947-1991)</h1>
+    <div class="hint">Clique sur les titres pour déplier. Utilise les boutons pour tout ouvrir/fermer. Pour Notion : héberge cette page (GitHub Pages) et fais <code>/embed</code>.</div>
+    <div class="toolbar">
+      <button id="expandAll" aria-controls="root" aria-label="Tout déplier">Tout déplier</button>
+      <button id="collapseAll" aria-controls="root" aria-label="Tout replier">Tout replier</button>
+    </div>
+
+    <div id="root" class="card">
+
+<!-- I -->
+<details>
+  <summary><strong>I. 1947-1955 : La naissance et la confrontation d’un monde bipolaire</strong></summary>
+
+  <details>
+    <summary>1) En 1947, la rupture entre les deux blocs est consommée</summary>
+    <ul>
+      <li>a) Les EU endossent des responsabilités mondiales</li>
+      <li>b) Le durcissement du régime stalinien</li>
+      <li>c) Les premiers conflits de la Guerre froide définissent les modalités de ce nouveau type d’affrontement</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>2) Deux modèles idéologiques et stratégiques s’affrontent pour la domination du monde</summary>
+    <ul>
+      <li>a) Deux visions du monde antagonistes</li>
+      <li>b) L’organisation de deux blocs militaires antagonistes</li>
+      <li>c) L’organisation de deux blocs économiques antagonistes</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>3) L’opposition Est/Ouest est marquée par une tentative de coexistence pacifique entre 1956 et 1962</summary>
+    <ul>
+      <li>a) Les premiers signes de dégel Est-Ouest</li>
+      <li>b) Les limites de la coexistence pacifique : consolidation des blocs et crises chaudes opposent les deux superpuissances</li>
+      <li>c) La poursuite de la compétition entre les deux blocs</li>
+    </ul>
+  </details>
+</details>
+
+<!-- II -->
+<details>
+  <summary><strong>II. La Détente (1962-1979) ne met pas un terme à l’affrontement Est-Ouest</strong></summary>
+
+  <details>
+    <summary>1) La Détente est une réponse à des crises internes dans les deux blocs et à l’émergence de nouveaux acteurs</summary>
+    <ul>
+      <li>a) La crise interne du bloc occidental</li>
+      <li>b) La crise interne du bloc oriental</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>2) Le retour de la diplomatie et du dialogue</summary>
+    <ul>
+      <li>a) Les accords de limitation des armements</li>
+      <li>b) La croissance des échanges commerciaux</li>
+      <li>c) Le règlement des désaccords territoriaux et sécuritaires en Europe</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>3) La Détente n’exclut pas la méfiance réciproque et le maintien de tensions dans les années 1970</summary>
+    <ul>
+      <li>a) La poursuite de la course aux armements</li>
+      <li>b) Le renforcement des tensions dans les années 1970</li>
+    </ul>
+  </details>
+</details>
+
+<!-- III -->
+<details>
+  <summary><strong>III. La fin de la Guerre froide et la transition vers un monde post-bipolaire</strong></summary>
+
+  <details>
+    <summary>1) Une situation internationale à nouveau très tendue au début des années 1980 : la « guerre fraîche »</summary>
+    <ul>
+      <li>a) Le choc de l’invasion de l’Afghanistan par l’Armée rouge</li>
+      <li>b) « America is back » sous Reagan</li>
+      <li>c) La reprise de la course aux armements</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>2) L’URSS est asphyxiée et M. Gorbatchev cherche à sauver le système communiste</summary>
+    <ul>
+      <li>a) L’URSS en crise à l’arrivée de Gorbatchev</li>
+      <li>b) La volonté de réformer le système</li>
+      <li>c) Gorbatchev crée malgré lui les conditions d’un effondrement du bloc soviétique</li>
+    </ul>
+  </details>
+</details>
+
+    </div>
+  </div>
+
+<script>
+  (function(){
+    const root = document.getElementById('root');
+    const expandBtn = document.getElementById('expandAll');
+    const collapseBtn = document.getElementById('collapseAll');
+
+    function setAll(open){
+      const nodes = root.querySelectorAll('details');
+      nodes.forEach(d => d.open = !!open);
+    }
+    expandBtn.addEventListener('click', () => setAll(true));
+    collapseBtn.addEventListener('click', () => setAll(false));
+
+    // Accessibilité: ouvrir un parent quand un enfant reçoit le focus via tab
+    root.addEventListener('focusin', (e) => {
+      const d = e.target.closest('details');
+      if(d){
+        let p = d.parentElement;
+        while(p){
+          if(p.tagName === 'DETAILS'){ p.open = true; }
+          p = p.parentElement;
+        }
+      }
+    });
+  })();
+</script>
+</body>
+</html>
